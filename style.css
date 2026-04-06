@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(250, 244, 211);
+    text-align:center;
+
+
+     font-family: verdana, sans-serif;
+}
+
+h1 { color: #01413b; }  /* Sets color for all H1 headings */
+h1 {
+    font-family: 'Lime', cursive; /* 'MyCustomFont' must match the name in step 2 */
+    color: #FAF4D3;
+    background-color: #074930;
+}
+
+h3 {
+    font-family: 'ShareTech', cursive; /* 'MyCustomFont' must match the name in step 2 */
+    color: #ff0000;
+  }
+
+.Border{
+    border: #074930;
+    border-style: dotted;
+}
+
+@font-face {
+    font-family: 'Lime';
+    src: url('Limelight-Regular.ttf'); /* Make sure this matches your filename exactly! */
+  }
+@font-face {
+    font-family: 'ShareTech';
+    src: url('ShareTech-Regular.ttf'); /* Make sure this matches your filename exactly! */
+  }
