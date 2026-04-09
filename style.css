@@ -7,20 +7,21 @@ body {
 }
 
 h1 { color: #01413b; }  /* Sets color for all H1 headings */
-h1 {
+h1 { margin: -8px;
     font-family: 'Lime', cursive; /* 'MyCustomFont' must match the name in step 2 */
     color: #FAF4D3;
     background-color: #074930;
 }
 
 h3 {
-    font-family: 'ShareTech', cursive; /* 'MyCustomFont' must match the name in step 2 */
+    font-family: 'ShareTech', cursive; 
     color: #ff0000;
   }
 
 .Border{
     border: #074930;
     border-style: dotted;
+    padding-right: 500px;
 }
 
 @font-face {
@@ -29,5 +30,27 @@ h3 {
   }
 @font-face {
     font-family: 'ShareTech';
-    src: url('ShareTech-Regular.ttf'); /* Make sure this matches your filename exactly! */
+    src: url('ShareTech-Regular.ttf'); 
   }
+.red{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    margin: 5px;
+    display: inline;
+}
+.green{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(3, 68, 41);
+    margin: 5px;
+    display: inline;
+}
+.blue{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(102, 182, 219);
+    margin: 5px;
+    display: inline;
+}
+
